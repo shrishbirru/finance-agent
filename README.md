@@ -1,6 +1,6 @@
 # FinSight — AI Spending Agent
 
-An **agentic AI personal-finance dashboard** that categorizes transactions, detects spending anomalies, and reports trends — then renders it all in a polished, recruiter-ready dashboard.
+An **agentic AI personal-finance dashboard** that categorizes transactions, detects spending anomalies, and reports trends — then renders it all in a polished dashboard.
 
 The analysis is orchestrated as a **LangGraph** agent: a stateful graph that flows through four reasoning nodes (`categorize → detect anomalies → analyze trends → generate insights`). It runs entirely on synthetic data out of the box, with **zero API keys required**, and transparently upgrades to LLM-written insights if you add an OpenAI key.
 
