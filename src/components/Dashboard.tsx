@@ -20,7 +20,7 @@ import { Panel } from "./Panel";
 import { SpendingTrendChart } from "./SpendingTrendChart";
 import { TransactionsTable } from "./TransactionsTable";
 
-const GITHUB_URL = "https://github.com";
+const GITHUB_URL = "https://github.com/shrishbirru/finance-agent";
 
 function GitHubIcon({ size = 16 }: { size?: number }) {
   return (
